@@ -66,7 +66,10 @@ A programming game project in development, exploring a desktop host and browser-
 ### My toolkit
 
 **Languages**  
-`Python`  `JavaScript`  `Java`  `C++`  `Kotlin`  `PHP`  `SQL`
+`Python`  `JavaScript`  `TypeScript`  `Java`  `C++`  `Kotlin`  `PHP`  `SQL`
+
+**Web development**  
+`HTML`  `CSS`  `JavaScript`  `TypeScript`
 
 **Frameworks & tools**  
 `Node.js`  `React`  `Git`  `Android Studio`  `PyTorch`  `MediaPipe`

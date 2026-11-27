@@ -35,26 +35,3 @@ A programming game project exploring a desktop host and browser-based multiplaye
 An ESP32 sound-monitoring device with hardware alerts and app control. I wrote the Arduino code.
 
 **Technologies:** C++, ESP32, Firebase  
-**Publication:** A public project link has not yet been added.
-
-## Practice and smaller projects
-
-These public repositories are included as a starting point for documenting my progression. Their descriptions, outputs, dates, and reflections need further work.
-
-- [EmployeeOOP](https://github.com/Jerp010/EmployeeOOP)
-- [SchoolBusOOP](https://github.com/Jerp010/SchoolBusOOP)
-- [SchoolOOP](https://github.com/Jerp010/SchoolOOP)
-- [OverloadOOP](https://github.com/Jerp010/OverloadOOP)
-- [BookOOP](https://github.com/Jerp010/BookOOP)
-- [CI/CD lab](https://github.com/Jerp010/ci-cd-lab)
-- [AnimeTrendEngine](https://github.com/Jerp010/AnimeTrendEngine)
-
-## Documentation still to add
-
-- Confirm a complete inventory of major and minor projects and link each published output.
-- Add project-specific contributions, screenshots or demonstrations, and outcomes.
-- Write personal reflections on challenges, decisions, lessons, and what to improve.
-- Add dates and context to smaller exercises so the progression is clear.
-- Review each project for information and materials that can be shared before publication.
-
-This index does not yet establish that every project is published or documented.

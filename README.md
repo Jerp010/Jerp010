@@ -1,50 +1,88 @@
 <div align="center">
 
-# Hi, I'm Jeff
+# Jeff Marquez
 
-**Computer science student · Aspiring software engineer**
+**Computer science student · Aspiring software engineer · Backend developer**
 
-I enjoy building things that make learning interactive, from multiplayer coding games to sign-language practice.
+Building interactive experiences, one problem at a time.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Jerp010-24292f?style=flat-square&logo=github)](https://github.com/Jerp010)
+![Focus](https://img.shields.io/badge/Focus-Software%20Engineering-2563a8?style=flat-square)
+![Based in](https://img.shields.io/badge/Based%20in-Philippines-0f766e?style=flat-square)
 
 </div>
 
 ---
 
-## A little about me
+### Hello, I'm Jeff
 
-I'm a BS Computer Science student at CIIT with an interest in software engineering and backend development. I like working on projects that bring together code, creativity, and a problem worth solving.
+I'm a BS Computer Science student at CIIT. I enjoy the challenge of making software work behind the scenes, especially when it helps people learn, play, or interact in a new way.
 
-## Selected projects
+My projects have taken me from multiplayer game backends to hand tracking and embedded devices. I'm working toward a career in software engineering, and I like learning by building.
 
-### [CoDecipher](https://github.com/Jerp010/CoDecipher)
-A multiplayer coding game where players solve masked code challenges solo, head-to-head, or as a team. I was the **main backend developer**.
+### Selected work
 
-🏆 3rd Place Overall and Best Theme Interpretation at CIIT Hackathon 2026
+<table>
+<tr>
+<td width="50%" valign="top">
 
-`Node.js`  `JavaScript`  `WebSockets`
+**[CoDecipher](https://github.com/Jerp010/CoDecipher)**  
+A multiplayer coding game with solo, head-to-head, and cooperative challenges. I was the **main backend developer**.
 
-### [SignSense](https://github.com/Jerp010/SignSense)
-A solo project for learning American Sign Language through hand tracking and machine learning. I developed the application independently.
+Awarded 3rd Place Overall and Best Theme Interpretation at CIIT Hackathon 2026.
 
-`Python`  `MediaPipe`  `OpenCV`  `PyTorch`
+<sub>Node.js · JavaScript · WebSockets</sub>
 
-### SoundCheck
-A sound-monitoring device with hardware alerts and app control. I wrote the Arduino code for its ESP32.
+</td>
+<td width="50%" valign="top">
 
-`C++`  `ESP32`  `Firebase`
+**[SignSense](https://github.com/Jerp010/SignSense)**  
+My solo ASL learning application, built around real-time hand tracking and machine learning.
 
-### [CodeBox](https://github.com/Jerp010/CodeBox)
+<sub>Python · MediaPipe · OpenCV · PyTorch</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**SoundCheck**  
+A sound-monitoring device with hardware alerts and app control. I wrote the Arduino code for the ESP32.
+
+<sub>C++ · ESP32 · Firebase</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**[CodeBox](https://github.com/Jerp010/CodeBox)**  
 A programming game project in development, exploring a desktop host and browser-based multiplayer experiences.
 
----
+<sub>JavaScript · Tauri · Multiplayer</sub>
 
-## Tools I’ve worked with
+</td>
+</tr>
+</table>
 
-**Languages:** Python, JavaScript, Java, C++, Kotlin, PHP, SQL  
-**Frameworks & tools:** Node.js, React, Git, Android Studio, PyTorch, MediaPipe
+### My toolkit
+
+**Languages**  
+`Python`  `JavaScript`  `Java`  `C++`  `Kotlin`  `PHP`  `SQL`
+
+**Frameworks & tools**  
+`Node.js`  `React`  `Git`  `Android Studio`  `PyTorch`  `MediaPipe`
+
+### GitHub activity
 
 <div align="center">
 
-[Explore my repositories](https://github.com/Jerp010?tab=repositories)
+[![Jeff's GitHub contribution streak](https://streak-stats.demolab.com/?user=Jerp010&theme=transparent&hide_border=true)](https://github.com/Jerp010)
 
+<sub>Contribution streaks update automatically. See my [GitHub profile](https://github.com/Jerp010) for the full contribution graph.</sub>
+
+</div>
+
+---
+
+<div align="center">
+<sub>Thanks for stopping by. Take a look around and see what I'm building.</sub>
 </div>

@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Jeff Marquez — Software engineering portfolio" width="100%"/>
+</p>
+
 <div align="center">
 
 # Jeff Marquez
@@ -5,6 +9,8 @@
 **Computer science student · Aspiring software engineer · Backend developer**
 
 Building interactive experiences, one problem at a time.
+
+[**Explore my tech portfolio →**](PORTFOLIO.md)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Jerp010-24292f?style=flat-square&logo=github)](https://github.com/Jerp010)
 ![Focus](https://img.shields.io/badge/Focus-Software%20Engineering-2563a8?style=flat-square)
@@ -62,6 +68,10 @@ A programming game project in development, exploring a desktop host and browser-
 </td>
 </tr>
 </table>
+
+### Project portfolio
+
+My [tech portfolio](PORTFOLIO.md) brings together featured work and smaller public projects. It is a work in progress as I add project documentation and reflections.
 
 ### My toolkit
 

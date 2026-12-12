@@ -21,6 +21,10 @@ jobs:
         uses: anmol098/waka-readme-stats@f3a05a90cddf436185171f5c2d91af3478fc10c3
         env:
           INPUT_GH_USER: ${{ github.repository_owner }}
+          # The action puts the token in the username slot. Supply GitHub's HTTPS token format.
+          GIT_CONFIG_COUNT: '1'
+          GIT_CONFIG_KEY_0: url.https://x-access-token:${{ github.token }}@github.com/Jerp010/Jerp010.git.insteadOf
+          GIT_CONFIG_VALUE_0: https://${{ github.token }}@github.com/Jerp010/Jerp010.git
         with:
           GH_TOKEN: ${{ github.token }}
           PUSH_TOKEN: ${{ github.token }}

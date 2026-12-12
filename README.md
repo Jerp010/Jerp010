@@ -115,7 +115,18 @@ My [tech portfolio](PORTFOLIO.md) brings together featured work and smaller publ
 #### Coding activity
 
 <!--START_SECTION:waka-->
-WakaTime stats will appear after the first successful update.
+📊 **This Week I Spent My Time On** 
+
+```text
+💬 Programming Languages: 
+No Activity Tracked This Week
+
+🔥 Editors: 
+No Activity Tracked This Week
+```
+
+
+ Last Updated on 12/12/2026 06:14:54 UTC
 <!--END_SECTION:waka-->
 
 ---

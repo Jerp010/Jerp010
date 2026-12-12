@@ -30,41 +30,59 @@ My projects have taken me from multiplayer game backends to hand tracking and em
 
 <table>
 <tr>
+<td width="48%" valign="middle">
+<a href="https://github.com/Jerp010/CodeBox/blob/v1.0.0/docs/altc4.md">
+<img src="https://raw.githubusercontent.com/Jerp010/CodeBox/v1.0.0/docs/screenshots/altc4.png" alt="Alt+C4 lobby screenshot from CodeBox v1.0.0" width="100%">
+</a>
+</td>
+<td width="52%" valign="middle">
+<h4><a href="https://github.com/Jerp010/CodeBox">CodeBox / Alt+C4</a></h4>
+<p><a href="https://github.com/Jerp010/CodeBox/releases/tag/v1.0.0"><img alt="CodeBox release v1.0.0" src="https://img.shields.io/badge/Team_release-v1.0.0-047857?style=flat-square&amp;labelColor=065F46"></a></p>
+<p>A multiplayer programming game. In Alt+C4, a Programmer fixes code while a Spec Holder guides them through a timed bomb-defusal round.</p>
+<p>I built the server-controlled rounds, role-specific screens, and recovery flow for the shared lobby. I checked in Chromium that players could return to the same lobby after a win or a loss.</p>
+<p><img alt="Tech stack" src="https://img.shields.io/badge/Tech_stack-047857?style=flat-square"><br>TypeScript · Node.js · WebSockets · Tauri</p>
+</td>
+</tr>
+</table>
+
+#### Backend and testing
+
+<table>
+<tr>
 <td width="50%" valign="top">
-
-**[CoDecipher](https://github.com/Jerp010/CoDecipher)**  
-A multiplayer coding game with solo, head-to-head, and cooperative challenges. I was the **main backend developer**.
-
-Awarded 3rd Place Overall and Best Theme Interpretation at CIIT Hackathon 2026.
-
-<sub>Node.js · JavaScript · WebSockets</sub>
-
+<h4><a href="https://github.com/Larusu/Event_Management_System">Event Management System</a></h4>
+<p><img alt="Tech stack" src="https://img.shields.io/badge/Tech_stack-047857?style=flat-square"><br>Dart · Flutter · Dart Frog · Firebase Auth · Firestore · Cloudinary</p>
+<p>Our campus event app. I built the filterable events feed, reviewed changes, expanded authentication tests, and documented gaps in coverage.</p>
 </td>
 <td width="50%" valign="top">
+<h4><a href="https://github.com/Jerp010/CoDecipher">CoDecipher</a></h4>
+<p><img alt="Tech stack" src="https://img.shields.io/badge/Tech_stack-047857?style=flat-square"><br>JavaScript · Node.js · Express · WebSockets</p>
+<p>A multiplayer coding game. I added a validator that catches mismatches between blanks and expected answers.</p>
+<p>Our team placed third overall and won Best Theme Interpretation at CIIT Hackathon Jam 2026.</p>
+</td>
+</tr>
+</table>
 
-**[SignSense](https://github.com/Jerp010/SignSense)**  
-My solo ASL learning application, built around real-time hand tracking and machine learning.
+#### Interfaces and tools
 
-<sub>Python · MediaPipe · OpenCV · PyTorch</sub>
-
+<table>
+<tr>
+<td width="50%" valign="top">
+<h4><a href="https://github.com/Jerp010/SignSense">SignSense</a></h4>
+<p><img alt="Tech stack" src="https://img.shields.io/badge/Tech_stack-047857?style=flat-square"><br>Python · OpenCV · MediaPipe · PyTorch</p>
+<p>My solo Python app for beginner ASL practice. I built a webcam recorder that saves labeled hand landmarks to CSV for training a PyTorch classifier.</p>
+</td>
+<td width="50%" valign="top">
+<h4><a href="https://github.com/whyburrito/Movie-Theatre-Ticketing-System">Movie Theatre Ticketing System</a></h4>
+<p><img alt="Tech stack" src="https://img.shields.io/badge/Tech_stack-047857?style=flat-square"><br>JavaScript · Node.js · Express · TMDB API · Puppeteer</p>
+<p>Our team’s cinema kiosk. I added the Now Showing carousel and filters for browsing movies.</p>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-**SoundCheck**  
-A sound-monitoring device with hardware alerts and app control. I wrote the Arduino code for the ESP32.
-
-<sub>C++ · ESP32 · Firebase</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**[CodeBox](https://github.com/Jerp010/CodeBox)**  
-A programming game project in development, exploring a desktop host and browser-based multiplayer experiences.
-
-<sub>JavaScript · Tauri · Multiplayer</sub>
-
+<td colspan="2" valign="top">
+<h4><a href="https://github.com/Larusu/KeySprint">KeySprint</a></h4>
+<p><img alt="Tech stack" src="https://img.shields.io/badge/Tech_stack-047857?style=flat-square"><br>Java (JLine) · Python (Textual) · C++</p>
+<p>Our team’s terminal typing game. I fixed the Java display so wrapped words scroll inside a four-row box and the active line stays visible.</p>
 </td>
 </tr>
 </table>
@@ -93,6 +111,12 @@ My [tech portfolio](PORTFOLIO.md) brings together featured work and smaller publ
 <sub>Contribution streaks update automatically. See my [GitHub profile](https://github.com/Jerp010) for the full contribution graph.</sub>
 
 </div>
+
+#### Coding activity
+
+<!--START_SECTION:waka-->
+WakaTime stats will appear after the first successful update.
+<!--END_SECTION:waka-->
 
 ---
 

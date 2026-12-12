@@ -22,12 +22,12 @@ An American Sign Language learning application using hand tracking and machine l
 **Technologies:** Python, MediaPipe, OpenCV, PyTorch  
 **Output:** [Repository and project documentation](https://github.com/Jerp010/SignSense)
 
-### [CodeBox](https://github.com/Jerp010/CodeBox)
-**Status:** In development
+### [CodeBox / Alt+C4](https://github.com/Jerp010/CodeBox)
+**Team release:** [v1.0.0](https://github.com/Jerp010/CodeBox/releases/tag/v1.0.0)
 
-A programming game project exploring a desktop host and browser-based multiplayer experiences. See the repository for its current scope and implementation status.
+CodeBox is a multiplayer programming game with a desktop host and browser-based players. I built Alt+C4’s server-controlled rounds, role-specific screens, and shared-lobby recovery, and verified return to the same lobby after wins and losses in Chromium.
 
-**Output:** [Repository and project documentation](https://github.com/Jerp010/CodeBox)
+**Contribution:** [Alt+C4 integration and browser checks (PR #22)](https://github.com/Jerp010/CodeBox/pull/22)
 
 ### SoundCheck
 **Role:** Arduino programming · **Type:** Team project · **Year:** 2026

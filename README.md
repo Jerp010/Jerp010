@@ -119,16 +119,16 @@ My [tech portfolio](PORTFOLIO.md) brings together featured work and smaller publ
 
 ```text
 💬 Programming Languages: 
-Other                    40 mins             ██████████░░░░░░░░░░░░░░░   39.02 % 
-Python                   38 mins             █████████░░░░░░░░░░░░░░░░   37.59 % 
-Markdown                 23 mins             ██████░░░░░░░░░░░░░░░░░░░   23.40 % 
+Python                   38 mins             █████████████░░░░░░░░░░░░   53.72 % 
+Markdown                 23 mins             ████████░░░░░░░░░░░░░░░░░   33.44 % 
+Other                    9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.84 % 
 
 🔥 Editors: 
-VS Code                  1 hr 42 mins        █████████████████████████   100.00 % 
+VS Code                  1 hr 11 mins        █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 17/12/2026 09:52:44 UTC
+ Last Updated on 18/12/2026 09:38:21 UTC
 <!--END_SECTION:waka-->
 
 ---
